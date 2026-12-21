@@ -14,7 +14,7 @@
   />
 
   <style>
-    /* Local Font Faces (place these files in the same folder as index.html) */
+    /* Local Font Faces (matching the files in the root of your repo) */
     @font-face {
       font-family: 'Aston Script';
       src: url('Aston Script 2.ttf') format('truetype');
@@ -89,7 +89,7 @@
     }
 
     header.scrolled {
-      background: rgba(250, 245, 240, 0.9);
+      background: rgba(250, 245, 240, 0.92);
       backdrop-filter: blur(12px);
       padding: 0.9rem 3rem;
       border-bottom: 1px solid rgba(90, 20, 36, 0.12);
@@ -144,12 +144,14 @@
       height: 46px;
       width: auto;
       object-fit: contain;
-      filter: brightness(0) invert(1);
+      filter: invert(1);
+      mix-blend-mode: screen;
       transition: filter 0.4s ease, transform 0.4s ease;
     }
 
     header.scrolled .nav-logo img {
       filter: none;
+      mix-blend-mode: multiply;
     }
 
     .nav-logo img:hover {
@@ -241,7 +243,8 @@
       width: min(320px, 72vw);
       height: auto;
       margin-bottom: 0.6rem;
-      filter: drop-shadow(0 6px 24px rgba(0, 0, 0, 0.35)) brightness(0) invert(1);
+      filter: invert(1);
+      mix-blend-mode: screen;
       opacity: 0;
       transform: translateY(16px);
       animation: fadeUp 1.1s ease 0.2s forwards;
@@ -447,6 +450,7 @@
       width: 110px;
       height: auto;
       margin-bottom: 1.6rem;
+      mix-blend-mode: multiply;
       opacity: 0.9;
     }
 
@@ -593,6 +597,7 @@
       width: 210px;
       height: auto;
       margin-bottom: 1.4rem;
+      mix-blend-mode: multiply;
     }
 
     .footer-address {
@@ -770,22 +775,22 @@
 
   <!-- Fullscreen Sequential Video Hero -->
   <section class="hero" aria-label="Maison Solène Experience">
-    <!-- Chapter 1: The Hotel Mansion (video_2.mp4) -->
+    <!-- Chapter 1: The Hotel Mansion -->
     <video
       id="videoMansion"
       class="hero-video active"
-      src="video_2.mp4"
+      src="images/Begin_with_the_supplied_Maison_fd13216c.mp4"
       autoplay
       muted
       playsinline
       preload="auto"
     ></video>
 
-    <!-- Chapter 2: Foyer & Sleepover Pillow Fight (video_1.mp4) -->
+    <!-- Chapter 2: Foyer & Sleepover Pillow Fight -->
     <video
       id="videoPillow"
       class="hero-video"
-      src="video_1.mp4"
+      src="images/once_your_eyes_enter_the_6af8cd8c.mp4"
       muted
       playsinline
       preload="auto"
@@ -1037,3 +1042,4 @@
   </script>
 </body>
 </html>
+
