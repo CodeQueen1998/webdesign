@@ -144,13 +144,15 @@
       height: 46px;
       width: auto;
       object-fit: contain;
-      filter: invert(1);
-      mix-blend-mode: screen;
+      filter: contrast(1.45) brightness(1.15);
+      mix-blend-mode: lighten;
+      -webkit-mask-image: radial-gradient(ellipse 74% 68% at 50% 50%, #000 58%, transparent 100%);
+      mask-image: radial-gradient(ellipse 74% 68% at 50% 50%, #000 58%, transparent 100%);
       transition: filter 0.4s ease, transform 0.4s ease;
     }
 
     header.scrolled .nav-logo img {
-      filter: none;
+      filter: invert(1) contrast(1.45) brightness(1.15);
       mix-blend-mode: multiply;
     }
 
@@ -240,11 +242,16 @@
     }
 
     .hero-emblem {
-      width: min(320px, 72vw);
+      width: min(360px, 78vw);
       height: auto;
       margin-bottom: 0.6rem;
-      filter: invert(1);
-      mix-blend-mode: screen;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      filter: contrast(1.5) brightness(1.2);
+      mix-blend-mode: lighten;
+      -webkit-mask-image: radial-gradient(ellipse 76% 70% at 50% 50%, #000 54%, transparent 100%);
+      mask-image: radial-gradient(ellipse 76% 70% at 50% 50%, #000 54%, transparent 100%);
       opacity: 0;
       transform: translateY(16px);
       animation: fadeUp 1.1s ease 0.2s forwards;
@@ -447,11 +454,14 @@
     }
 
     .intro-logo {
-      width: 110px;
+      width: 180px;
       height: auto;
       margin-bottom: 1.6rem;
+      filter: invert(1) contrast(1.45) brightness(1.1);
       mix-blend-mode: multiply;
-      opacity: 0.9;
+      -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000 58%, transparent 100%);
+      mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000 58%, transparent 100%);
+      opacity: 0.92;
     }
 
     .eyebrow {
@@ -594,10 +604,13 @@
     }
 
     .footer-logo {
-      width: 210px;
+      width: 220px;
       height: auto;
       margin-bottom: 1.4rem;
+      filter: invert(1) contrast(1.45) brightness(1.1);
       mix-blend-mode: multiply;
+      -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000 58%, transparent 100%);
+      mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000 58%, transparent 100%);
     }
 
     .footer-address {
@@ -765,7 +778,7 @@
 
     <a href="#" class="nav-logo" aria-label="Maison Solène Home">
       <img
-        src="https://raw.githubusercontent.com/CodeQueen1998/webdesign/refs/heads/main/maisonsolene.png"
+        src="https://raw.githubusercontent.com/CodeQueen1998/webdesign/refs/heads/main/maison.png"
         alt="Maison Solène"
       />
     </a>
@@ -800,7 +813,7 @@
 
     <div class="hero-content">
       <img
-        src="https://raw.githubusercontent.com/CodeQueen1998/webdesign/refs/heads/main/maisonsolene.png"
+        src="https://raw.githubusercontent.com/CodeQueen1998/webdesign/refs/heads/main/maison.png"
         alt="Maison Solène Logo"
         class="hero-emblem"
       />
@@ -919,7 +932,7 @@
   <!-- Footer -->
   <footer>
     <img
-      src="https://raw.githubusercontent.com/CodeQueen1998/webdesign/refs/heads/main/maisonsolene.png"
+      src="https://raw.githubusercontent.com/CodeQueen1998/webdesign/refs/heads/main/maison.png"
       alt="Maison Solène"
       class="footer-logo"
     />
